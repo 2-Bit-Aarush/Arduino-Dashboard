@@ -1,0 +1,45 @@
+p{
+    color: rgb(0, 153, 255);
+    font-size: 50px;
+    font-family: Arial, sans-serif;
+    text-justify: center;
+    text-align: center;
+
+}
+
+body{
+    margin: 0;
+}
+
+.bg{
+    height: 100vh;
+    width: 100vw;
+
+    background-color:rgb(170, 202, 228);
+
+}
+.content{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.off{
+    border-radius: 50px;
+     position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(233, 115, 95);
+    color: rgb(255, 255, 255);
+}
+.on{
+    border-radius: 50px;
+     position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(103, 180, 103);
+    color: rgb(255, 255, 255);
+}
